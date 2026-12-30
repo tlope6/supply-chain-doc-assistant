@@ -1,0 +1,3 @@
+body{font-family:Verdana,sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;color:#16302b;background:#f7faf9;line-height:1.5}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #bccbc6;padding:.5rem;text-align:left}
+.bad{background:#ffe0dc;color:#8a1c0f}button,input{font:inherit;padding:.5rem}
